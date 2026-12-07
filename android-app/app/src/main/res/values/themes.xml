@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Lookora" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Lookora.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#211332</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/brand_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.Lookora</item>
+    </style>
+</resources>

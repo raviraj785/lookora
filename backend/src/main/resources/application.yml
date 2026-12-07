@@ -1,0 +1,33 @@
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: never
+spring:
+  application:
+    name: lookora
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/lookora}
+    username: ${POSTGRES_USER:lookora}
+    password: ${POSTGRES_PASSWORD:}
+    hikari:
+      data-source-properties:
+        logServerErrorDetail: false
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+springdoc:
+  api-docs:
+    enabled: ${OPENAPI_ENABLED:true}
+  swagger-ui:
+    enabled: ${OPENAPI_ENABLED:true}
+lookora:
+  jwt-secret: ${JWT_SECRET:}
+  admin-origin: ${ADMIN_ORIGIN:http://localhost:5173}

@@ -1,0 +1,7 @@
+target
+.env
+.env.*
+.local-tools
+secrets
+*.pem
+*.key
